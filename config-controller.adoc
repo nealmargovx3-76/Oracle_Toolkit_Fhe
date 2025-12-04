@@ -1,0 +1,2 @@
+// Auto-generated file: D:\MyCode\zama\demo\config-controller.adoc
+// Generated at: 2025-10-20T11:57:43.249Z
